@@ -47,7 +47,7 @@
         <guava.version>33.8.0-jre</guava.version>
         <auth0-jwt.version>4.6.2</auth0-jwt.version>
 
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
         <assertj.version>3.27.7</assertj.version>
         <mockwebserver3.version>5.5.1</mockwebserver3.version>
         <testpki.version>0.5.0</testpki.version>
